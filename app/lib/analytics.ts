@@ -16,6 +16,7 @@ export const CONTENT_GROUPS: Record<string, string> = {
   "/phone-orders-vs-pre-orders": "vs_phone_orders",
   "/about": "about",
   "/pricing": "pricing",
+  "/my-course": "golfer_request",
   "/one-pager": "one_pager",
   "/card": "contact_card",
   "/cheyenne": "internal_cheyenne",

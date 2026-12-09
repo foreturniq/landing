@@ -176,6 +176,7 @@ export const DEMO_MENU_URL = process.env.NEXT_PUBLIC_DEMO_MENU_URL ?? "";
 export const COMPANY_LINKS = [
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About" },
+  { href: "/my-course", label: "For Golfers" },
 ];
 export const COMPARE_LINKS = [
   { href: "/phone-orders-vs-pre-orders", label: "Phone Orders vs Pre-Orders" },

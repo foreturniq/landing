@@ -29,6 +29,7 @@ Built for golf course general managers, assistant managers and F&B directors.
 - [Pricing](https://foreturniq.com/pricing): free for the course; 5% + $0.50 golfer fee, with an order and monthly calculator
 - [Phone Orders vs Pre-Orders](https://foreturniq.com/phone-orders-vs-pre-orders): taking food orders by phone compared with pre-orders
 - [About](https://foreturniq.com/about): founder and contact
+- [For Golfers](https://foreturniq.com/my-course): golfers ask for Foreturn IQ at their own course
 
 ## Contact
 - General: info@foreturniq.com
