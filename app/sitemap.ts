@@ -63,6 +63,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: "https://foreturniq.com/golf-course-fb-metrics",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: "https://foreturniq.com/turn-leakage",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: "https://foreturniq.com/turn-capture-rate",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: "https://foreturniq.com/fb-revenue-per-round",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: "https://foreturniq.com/phone-orders-vs-pre-orders",
       lastModified: new Date(),
       changeFrequency: "monthly",
