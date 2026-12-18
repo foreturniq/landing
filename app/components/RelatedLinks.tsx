@@ -1,10 +1,17 @@
-import { HUB, USE_CASES } from "../lib/site";
+import { HUB, USE_CASES, type UseCase } from "../lib/site";
 import Link from "next/link";
 
 // Related block for use-case pages: sibling use cases first, then the hub.
-// Chosen from the USE_CASES cluster in lib/site.ts, never at random.
-export default function RelatedLinks({ current }: { current: string }) {
-  const links = [...USE_CASES.filter((p) => p.href !== current), HUB];
+// Chosen from the USE_CASES cluster in lib/site.ts, never at random. Pass
+// `cluster` to show a different set (e.g. GUIDES) in place of the use cases.
+export default function RelatedLinks({
+  current,
+  cluster = USE_CASES,
+}: {
+  current: string;
+  cluster?: UseCase[];
+}) {
+  const links = [...cluster.filter((p) => p.href !== current), HUB];
 
   return (
     <aside

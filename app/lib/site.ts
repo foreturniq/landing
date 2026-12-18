@@ -84,6 +84,10 @@ export type PageDates = { published: string; modified: string }; // YYYY-MM-DD
 
 export const PAGE_DATES: Record<string, PageDates> = {
   "/phone-orders-vs-pre-orders": { published: "2026-10-10", modified: "2026-10-11" },
+  "/golf-course-fb-metrics": { published: "2026-12-17", modified: "2026-12-17" },
+  "/turn-leakage": { published: "2026-12-17", modified: "2026-12-17" },
+  "/turn-capture-rate": { published: "2026-12-17", modified: "2026-12-17" },
+  "/fb-revenue-per-round": { published: "2026-12-17", modified: "2026-12-17" },
 };
 
 export function formatPageDate(iso: string) {
@@ -178,6 +182,31 @@ export const COMPANY_LINKS = [
   { href: "/about", label: "About" },
   { href: "/my-course", label: "For Golfers" },
 ];
+// F&B metrics guides: the glossary hub first, then one page per metric.
+// Linked from the footer and from each guide's Related block.
+export const GUIDES: UseCase[] = [
+  {
+    href: "/golf-course-fb-metrics",
+    label: "Golf Course F&B Metrics",
+    blurb: "The numbers that show how golfers buy: capture rates, F&B per round and leakage.",
+  },
+  {
+    href: "/turn-leakage",
+    label: "Turn Leakage",
+    blurb: "What the turn line costs in a season, with a calculator for your own numbers.",
+  },
+  {
+    href: "/turn-capture-rate",
+    label: "Turn Capture Rate",
+    blurb: "The share of golfers who buy at the turn, and how to measure it in 15 minutes.",
+  },
+  {
+    href: "/fb-revenue-per-round",
+    label: "F&B Revenue per Round",
+    blurb: "The one F&B number that compares fairly across months, seasons and courses.",
+  },
+];
+
 export const COMPARE_LINKS = [
   { href: "/phone-orders-vs-pre-orders", label: "Phone Orders vs Pre-Orders" },
 ];

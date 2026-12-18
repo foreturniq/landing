@@ -4,6 +4,7 @@ import {
   COMPANY_LINKS,
   CONTACT,
   COMPARE_LINKS,
+  GUIDES,
   HUB,
   SOCIAL_LINKS,
   USE_CASES,
@@ -13,6 +14,7 @@ import { MentionsStrip } from "./Proof";
 const groups = [
   { title: "Use Cases", links: [HUB, ...USE_CASES] },
   { title: "Compare", links: COMPARE_LINKS },
+  { title: "F&B Metrics", links: GUIDES },
   { title: "Company", links: COMPANY_LINKS },
 ];
 
